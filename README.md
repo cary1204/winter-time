@@ -16,7 +16,7 @@ Will try to remake this with React some times later.
 - Time
 - Falling snow
 - Moon phases
-- Planets visible from naked eye
+- Planets visible from naked eye (the planets will be some what accurate locations but will need your location access)
 - Mobile tilt sense (click the screen and press `allow` for the tilt sensor)
 
 ## Some stuff used / Credits
