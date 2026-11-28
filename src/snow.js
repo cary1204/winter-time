@@ -4,7 +4,7 @@ const ctx = canvas.getContext('2d');
 const FLAKE_COUNT = 40;
 const MAX_ANGLE = 60;
 const MARGIN = 60;
-const MAX_SHARPNESS = 1; // 1 = smooth , 2 = crisper 
+const MAX_SHARPNESS = 2; // 1 = smooth , 2 = crisper 
 
 const prefersReducedMotion = window.matchMedia(
   '(prefers-reduced-motion: reduce)'
