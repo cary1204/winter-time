@@ -173,7 +173,7 @@ function project() {
     x: width * (1 - (small ? 0.1 : 0.14)) - R,
     y: height * (small ? 0.08 : 0.12) + R,
   };
-
+  
   const box = textBox();
   const top = height * TOP + 20;
   const bottom = height * HORIZON - 10;
@@ -243,6 +243,7 @@ function project() {
     labelBoxes.push(labelAt(labelY));
     return { ...p, labelY };
   });
+  draw();
 }
 
 function updateInfo() {

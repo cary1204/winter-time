@@ -6,22 +6,20 @@ Tried to use Vite and npm instead of plain html for this time, cool stuff. Have 
 
 Will try to remake this with React some times later.
 
-**demo → https://cary1204.github.io/winter-time/**
+**demo → [https://cary1204.github.io/winter-time/](https://cary1204.github.io/winter-time/)**
 
 <img src="screenshot.png" alt="Winter Night screenshot" width="750">
 
+## Features
 
-# Features
+- Unoptimized Code that might lag your browser
+- Time
+- Falling snow
+- Moon phases
+- Planets visible from naked eye
+- Mobile tilt sense (click the screen and press `allow` for the tilt sensor)
 
- - Unoptimized Code that might lag your browser
- - Time
- - Falling snow
- - Moon phases
- - Planets visible from naked eye
- - Mobile tilt sense (click the screen and press `allow` for the tilt sensor)
-
-
-# Some stuff used / Credits
+## Some stuff used / Credits
 
 Build tool: [Vite](https://vite.dev)
 
@@ -37,12 +35,12 @@ music: [pixabay no copyright music](https://pixabay.com/)
 
 ## How to run
 
-```
+```bash
 npm install
 npm run dev
 ```
 
-Opens the url displayed on the bottom
+Open the url displayed on the bottom
 
 ## Scripts
 
